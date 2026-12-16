@@ -17,17 +17,23 @@ entities:
         class: total_increasing
         mapping:
           - scale: 10
-      - id: 102
-        type: integer
-        name: daily
-        mapping:
-          - scale: 100
       - id: 118
         type: string
         name: model
       - id: 119
         type: string
         name: mac_address
+  - entity: sensor
+    name: Daily energy
+    class: energy
+    dps:
+      - id: 102
+        type: integer
+        name: sensor
+        unit: kWh
+        class: total_increasing
+        mapping:
+          - scale: 100
   - entity: switch
     hidden: true
     dps:
